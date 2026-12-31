@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-template-regression-differ"
+version = "0.1.0"
+description = "Compares two versions of system/skill prompt templates across rendered variable fixtures, reporting token delta, instruction-loss diffs, and placeholder mismatches"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+prompt-template-regression-differ = "prompt_template_regression_differ.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["prompt_template_regression_differ*"]
